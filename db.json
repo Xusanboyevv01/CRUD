@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "name": "Rasuljon",
+      "lastname": "Abdullayev",
+      "id": "2"
+    },
+    {
+      "name": "Rahmatulloh",
+      "id": "3",
+      "lastName": "Mamadaliyev",
+      "hobby": "Play ROBLOX"
+    },
+    {
+      "name": "Ibrohim",
+      "surname": "Xusanboyev",
+      "id": "1wo6g2vKv4U"
+    },
+    {
+      "name": "rahmatullo",
+      "id": "pZki8cXjI14"
+    },
+    {
+      "name": "jjj",
+      "id": "uj32DscheCE"
+    },
+    {
+      "firstName": "ibrohim",
+      "lastName": "Khusanboyev",
+      "email": "ibrohimhusanbaev68@gmail.com",
+      "phone": "91 366 86-66",
+      "topic": "React",
+      "slot": "Afternoon",
+      "id": "dVak4wdqvg0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

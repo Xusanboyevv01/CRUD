@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: cursive;
+}
+.katta-div {
+  min-height: 100vh;
+  background: #0D0B61;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ikkinchi-div {
+  background: 294669;
+  border-radius: 18px;
+  padding: 32px 36px;
+  width: 700px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 1.5px solid white;
+
+}
+
+.ikkinchi-div h2 {
+  text-align: center;
+  margin-bottom: 0;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.place {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+
+.ikkinchi-div label {
+  font-size: 1rem;
+  margin-bottom: 2px;
+  font-weight: 500;
+}
+
+.NEW {
+  display: flex;
+  gap: 10px;
+}
+
+.ikkinchi-div select {
+    display: flex;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 6px;
+  background: #23234a;
+  color: white;
+}
+.ikkinchi-div input{
+      display: flex;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 6px;
+  background: #23234a;
+  color: white;
+}
+
+.ikkinchi-div input {
+  color: #202940;
+}
+.Last{
+  text-align: center;
+  margin-left: 90px;
+}
+.ikkinchi-div select {
+  color: #b0b0c3;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 12px 0;
+  border: none;
+  border-radius: 24px;
+  background: rgb(106, 29, 98);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 140px;
+  text-align: center;
+    align-self: center;
+}
+
